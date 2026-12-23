@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>わんさんぽ(配色の確認)</title>
+  <style>
+    :root {
+      --base: #FFF8F0;    /* ベース:背景 */
+      --main: #3A2E1F;    /* メイン:見出し・文字 */
+      --accent: #2E7D32;  /* アクセント:申し込みボタン */
+    }
+    body {
+      margin: 0;
+      background: var(--base);
+      color: var(--main);
+      font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.8;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 {
+      font-size: 40px;
+      margin: 0 0 16px;
+    }
+    p {
+      font-size: 16px;
+      margin: 0 0 32px;
+    }
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 16px 40px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    h2 {
+      font-size: 24px;
+      margin: 64px 0 16px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 24px;
+    }
+
+    /* スマホ幅(768px以下)のときだけ、大見出しを小さくする */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>お留守番の間に、<br>わんこのお散歩を。</h1>
+    <p>わんさんぽは、スタッフがご自宅に伺い、愛犬をお散歩に連れて行く散歩代行サービスです。</p>
+    <a class="button" href="#">無料で相談する</a>
+
+    <h2>3つの安心</h2>
+    <ul>
+      <li>犬の扱いに慣れたスタッフが担当します</li>
+      <li>お散歩の様子を写真でご報告します</li>
+      <li>初回は無料でご相談いただけます</li>
+    </ul>
+  </div>
+</body>
+</html>
